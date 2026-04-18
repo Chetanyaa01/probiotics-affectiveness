@@ -1,0 +1,70 @@
+============================================================
+PROBIOTIC EFFECTIVENESS MODEL TRAINING RESULTS
+============================================================
+
+
+========================================
+MODEL: Logistic Regression
+========================================
+Train Accuracy: 0.9565
+Test Accuracy: 0.9600
+CV Score: 0.9550 (+/- 0.0021)
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.97      0.95      0.96       498
+           1       0.95      0.97      0.96       502
+
+    accuracy                           0.96      1000
+   macro avg       0.96      0.96      0.96      1000
+weighted avg       0.96      0.96      0.96      1000
+
+
+Confusion Matrix:
+[[473  25]
+ [ 15 487]]
+
+========================================
+MODEL: K-Nearest Neighbors
+========================================
+Train Accuracy: 0.9838
+Test Accuracy: 0.9840
+CV Score: 0.9790 (+/- 0.0024)
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.99      0.98      0.98       498
+           1       0.98      0.99      0.98       502
+
+    accuracy                           0.98      1000
+   macro avg       0.98      0.98      0.98      1000
+weighted avg       0.98      0.98      0.98      1000
+
+
+Confusion Matrix:
+[[486  12]
+ [  4 498]]
+
+========================================
+MODEL: Decision Tree
+========================================
+Train Accuracy: 0.9975
+Test Accuracy: 0.9700
+CV Score: 0.9590 (+/- 0.0048)
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.96      0.98      0.97       498
+           1       0.98      0.96      0.97       502
+
+    accuracy                           0.97      1000
+   macro avg       0.97      0.97      0.97      1000
+weighted avg       0.97      0.97      0.97      1000
+
+
+Confusion Matrix:
+[[487  11]
+ [ 19 483]]
